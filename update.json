@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "url": "https://github.com/lazyi000/lazy-executor-releases/releases/latest/download/LazyExecutor.exe",
-  "notes": "primeira versao publica"
+  "notes": "proteção reforçada: anti-depuração, integridade em memória e sessão assinada"
 }
