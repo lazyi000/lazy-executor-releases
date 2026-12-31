@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "url": "https://github.com/lazyi000/lazy-executor-releases/releases/latest/download/LazyExecutor.exe",
-  "notes": "ponte de IA (MCP), crash reporter e editor melhorado"
+  "notes": "aba MCP no app: status da ponte de IA e como conectar"
 }
